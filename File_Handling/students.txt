@@ -1,0 +1,12 @@
+My name is alok
+Alok
+Rahul
+Amit
+Name: Alok
+Age: 25
+Course: Python
+----------------
+Name: Rahul
+Age: 24
+Course: Java
+----------------
